@@ -6,5 +6,5 @@
 
 ## V2.0.0
 
-*  [English](https://github.com/bluetianx/BirdMessenger/blob/v2.0.0/docs/doc_eng.md)
-*  [中文文档](https://github.com/bluetianx/BirdMessenger/blob/v2.0.0/docs/doc_zh.md)
+*  [English](https://github.com/bluetianx/BirdMessenger/blob/v2.0Doc/docs/doc_eng.md)
+*  [中文文档](https://github.com/bluetianx/BirdMessenger/blob/v2.0Doc/docs/doc_zh.md)

@@ -8,3 +8,8 @@
 
 *  [English](https://github.com/bluetianx/BirdMessenger/blob/v2.2.0/docs/doc_eng.md)
 *  [中文文档](https://github.com/bluetianx/BirdMessenger/blob/v2.2.0/docs/doc_zh.md)
+
+## v3.X
+
+*  [English](https://github.com/bluetianx/BirdMessenger/blob/ch3.0/docs/doc_eng.md)
+*  [中文文档](https://github.com/bluetianx/BirdMessenger/blob/ch3.0/docs/doc_zh.md)

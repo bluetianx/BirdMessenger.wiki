@@ -13,3 +13,9 @@
 
 *  [English](https://github.com/bluetianx/BirdMessenger/blob/ch3.0/docs/doc_eng.md)
 *  [中文文档](https://github.com/bluetianx/BirdMessenger/blob/ch3.0/docs/doc_zh.md)
+
+
+## v4.X
+
+*  [English](https://github.com/bluetianx/BirdMessenger/blob/ch4.0/docs/doc_eng.md)
+*  [中文文档](https://github.com/bluetianx/BirdMessenger/blob/ch4.0/docs/doc_zh.md)

@@ -4,7 +4,7 @@ A .NET client for resumable tus uploads and HTTP downloads. 青鸟是支持断�
 
 ## 4.1.0-beta · Resumable downloads / 断点下载
 
-[GitHub pre-release and packages](https://github.com/bluetianx/BirdMessenger/releases/tag/v4.1.0-beta) · [English guide](https://github.com/bluetianx/BirdMessenger/blob/v4.1.0-beta/docs/doc_eng.md#tusdownloadasync) · [中文文档](https://github.com/bluetianx/BirdMessenger/blob/v4.1.0-beta/docs/doc_zh.md#tusdownloadasync) · [Demo](https://github.com/bluetianx/BirdMessenger/blob/v4.1.0-beta/samples/demo/Program.cs)
+[NuGet](https://www.nuget.org/packages/BirdMessenger/4.1.0-beta) · [GitHub pre-release and packages](https://github.com/bluetianx/BirdMessenger/releases/tag/v4.1.0-beta) · [English guide](https://github.com/bluetianx/BirdMessenger/blob/v4.1.0-beta/docs/doc_eng.md#tusdownloadasync) · [中文文档](https://github.com/bluetianx/BirdMessenger/blob/v4.1.0-beta/docs/doc_zh.md#tusdownloadasync) · [Demo](https://github.com/bluetianx/BirdMessenger/blob/v4.1.0-beta/samples/demo/Program.cs)
 
 ```sh
 dotnet add package BirdMessenger --version 4.1.0-beta
